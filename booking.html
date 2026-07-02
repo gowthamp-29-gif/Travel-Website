@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Your Tour | Explore Andhra Tours</title>
+
+    <meta name="description" content="Book your dream tour with Explore Andhra Tours.">
+    <meta name="keywords" content="Booking, Tour, Travel, Andhra Pradesh">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+
+    <div class="logo">
+        <h2>Explore Andhra Tours</h2>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="packages.html">Packages</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+</header>
+
+<section>
+
+<h1 style="text-align:center;color:#0b7285;margin-bottom:30px;">
+Book Your Tour
+</h1>
+
+<form onsubmit="return validateForm()"
+style="max-width:600px;margin:auto;background:white;padding:30px;border-radius:10px;box-shadow:0 5px 15px rgba(0,0,0,.2);">
+
+<label>Full Name</label><br>
+<input type="text" id="name" style="width:100%;padding:10px;margin:10px 0;"><br>
+
+<label>Email</label><br>
+<input type="email" id="email" style="width:100%;padding:10px;margin:10px 0;"><br>
+
+<label>Phone Number</label><br>
+<input type="tel" id="phone" style="width:100%;padding:10px;margin:10px 0;"><br>
+
+<label>Select Package</label><br>
+
+<select id="package" style="width:100%;padding:10px;margin:10px 0;">
+<option>Vizag Beach Tour</option>
+<option>Araku Valley Tour</option>
+<option>Tirupati Darshan</option>
+</select>
+
+<label>Travel Date</label><br>
+<input type="date" style="width:100%;padding:10px;margin:10px 0;"><br>
+
+<label>Message</label><br>
+
+<textarea rows="5"
+style="width:100%;padding:10px;margin:10px 0;"></textarea>
+
+<br>
+
+<button type="submit" class="btn">
+Book Now
+</button>
+
+</form>
+
+</section>
+
+<footer>
+
+<p>© 2026 Explore Andhra Tours | All Rights Reserved</p>
+
+</footer>
+
+<script>
+
+function validateForm(){
+
+let name=document.getElementById("name").value;
+let email=document.getElementById("email").value;
+let phone=document.getElementById("phone").value;
+
+if(name==""||email==""||phone==""){
+alert("Please fill all required fields.");
+return false;
+}
+
+alert("Booking Submitted Successfully!");
+
+return true;
+
+}
+
+</script>
+
+</body>
+</html>
